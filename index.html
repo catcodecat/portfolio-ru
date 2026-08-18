@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Портфолио — автоматизация бизнес-процессов</title>
+<meta name="description" content="Разработка сайтов и веб-приложений с автоматизацией: заявки и бронирования попадают в базу, статусы обновляются без ручной работы.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Лариса Беленькая — разработка и автоматизация">
+<meta property="og:description" content="Сайты и веб-приложения, которые убирают ручную рутину. Срок — от 3 дней до 2 недель.">
+<meta property="og:image" content="https://larisa-belenkaja.netlify.app/assets/og-preview.jpg">
+<meta property="og:url" content="https://larisa-belenkaja.netlify.app/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="ambient">
+  <div class="grain"></div>
+</div>
+
+<div class="flow-track" id="flowTrack">
+  <div class="flow-fill" id="flowFill"></div>
+  <div class="flow-dot" id="flowDot"></div>
+</div>
+
+<header>
+  <div class="wrap">
+    <div class="brand">catcodecat<span>.</span>dev</div>
+    <nav>
+      <a href="#projects">проекты</a>
+      <a href="#automation">автоматизация</a>
+      <a href="#stack">стек</a>
+      <a href="#approach">подход</a>
+      <a href="#contact">контакты</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-text">
+    <div class="eyebrow"><span class="dot"></span>открыта для проектов</div>
+    <div class="name-row">
+      <h1>Лариса Беленькая</h1>
+      <div class="hero-photo-small">
+        <img src="img/photo.jpg" alt="Лариса Беленькая" loading="lazy">
+      </div>
+    </div>
+    <div class="role"><span id="roleText">Разработчик — автоматизация бизнес-процессов</span><span class="cursor"></span></div>
+    <p class="pitch">
+      Собираю сайты и веб-приложения, которые автоматизируют рутину бизнеса: заявки и
+      бронирования сами попадают в базу, статусы обновляются без ручной работы, админ
+      видит всё в одной панели вместо почты и таблиц. Работаю с AI-инструментами
+      разработки (Claude Code, Codex) как с усилителем скорости — код, архитектуру
+      и логику продумываю сама.
+    </p>
+    <div class="timeline-note">Обычный срок реализации — от 3 дней до 2 недель.</div>
+    <div class="tags">
+      <span class="tag">React / Vite</span>
+      <span class="tag">Node.js / Express</span>
+      <span class="tag">PostgreSQL · MySQL · MongoDB · SQLite</span>
+      <span class="tag">JWT / роли доступа</span>
+      <span class="tag">Docker</span>
+      <span class="tag">AI-ассистированная разработка</span>
+    </div>
+    <a class="cta-button" href="https://t.me/laralaura05" target="_blank" rel="noopener">Написать</a>
+
+    <div class="pipeline">
+      <div class="pipe-node"><div class="pipe-icon">📝</div>заявка</div>
+      <div class="pipe-line"><div class="pipe-packet" style="animation-delay:0s"></div></div>
+      <div class="pipe-node"><div class="pipe-icon">🗄️</div>база данных</div>
+      <div class="pipe-line"><div class="pipe-packet" style="animation-delay:0.9s"></div></div>
+      <div class="pipe-node"><div class="pipe-icon">🔔</div>статус</div>
+      <div class="pipe-line"><div class="pipe-packet" style="animation-delay:1.8s"></div></div>
+      <div class="pipe-node"><div class="pipe-icon">✅</div>обработано</div>
+    </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Проекты</h2>
+      <div class="rule"></div>
+      <div class="section-note">5 развёрнутых</div>
+    </div>
+
+    <div class="project p-c1">
+      <div class="p-index">01</div>
+      <div>
+        <div class="p-name">Blanc Studio</div>
+        <div class="p-role">Студия 3D-визуализации и дизайна интерьеров</div>
+        <p class="p-desc">
+          Сайт-визитка с портфолио проектов, формой заявки на консультацию и админ-панелью
+          для обработки входящих запросов.
+        </p>
+        <div class="p-automation">
+          <b>Что автоматизировано</b>
+          Заявка с сайта сразу попадает в панель администратора со статусами
+          «новая / прочитана / обработана» — вместо проверки почты вручную.
+        </div>
+        <div class="p-stack">
+          <span>React 18</span><span>Vite</span><span>React Router</span>
+          <span>Express</span><span>Docker</span><span>Тесты smoke/API</span>
+        </div>
+        <div class="p-meta">
+          <div class="p-status">API + admin dashboard</div>
+          <div class="p-deadline">Срок — 3 недели</div>
+        </div>
+      </div>
+      <div class="p-links">
+        <a href="https://blanc-studio.netlify.app/" target="_blank" rel="noopener">→ сайт</a>
+        <a href="https://github.com/catcodecat/Site_Vitrine_Blanc_Studio" target="_blank" rel="noopener">→ код</a>
+      </div>
+    </div>
+
+    <div class="project p-c5">
+      <div class="p-index">02</div>
+      <div>
+        <div class="p-name">Laura Del</div>
+        <div class="p-role">Консультант по ИИ и автоматизации бизнеса</div>
+        <p class="p-desc">
+          One-page сайт с описанием услуг и реальных кейсов применения ИИ, формой обратной
+          связи, подключённой к базе данных, и админ-панелью для обработки заявок по статусам.
+        </p>
+        <div class="p-automation">
+          <b>Что автоматизировано</b>
+          Полный цикл заявки: форма → база данных → статус «новое / прочитано / обработано»
+          в панели — без единого ручного шага между визитом на сайт и ответом клиенту.
+        </div>
+        <div class="p-stack">
+          <span>HTML/CSS/JS</span><span>Node · Express</span><span>SQLite</span>
+        </div>
+        <div class="p-meta">
+          <div class="p-status">динамический контент через API</div>
+          <div class="p-deadline">Срок — 10 дней</div>
+        </div>
+      </div>
+      <div class="p-links">
+        <a href="https://laura-del.netlify.app/" target="_blank" rel="noopener">→ сайт</a>
+        <a href="https://github.com/catcodecat/Site_Vitrine_Laura_Del" target="_blank" rel="noopener">→ код</a>
+      </div>
+    </div>
+
+    <div class="project p-c4">
+      <div class="p-index">03</div>
+      <div>
+        <div class="p-name">Lesson Grec</div>
+        <div class="p-role">Частные уроки греческого языка</div>
+        <p class="p-desc">
+          Сайт-визитка преподавателя с описанием форматов занятий, формой записи на урок и
+          формой обратной связи, данные из которых сохраняются в базе.
+        </p>
+        <div class="p-automation">
+          <b>Что автоматизировано</b>
+          Заявки на урок и сообщения из формы контактов больше не теряются в почте —
+          преподаватель видит их в одном месте через админ-интерфейс.
+        </div>
+        <div class="p-stack">
+          <span>HTML/CSS/JS</span><span>Node · Express</span><span>SQLite</span>
+        </div>
+        <div class="p-meta">
+          <div class="p-status">заявки и контакты — в базе</div>
+          <div class="p-deadline">Срок — 2 недели</div>
+        </div>
+      </div>
+      <div class="p-links">
+        <a href="https://lesson-grec.netlify.app/" target="_blank" rel="noopener">→ сайт</a>
+        <a href="https://github.com/catcodecat/greek-lessons-sonia" target="_blank" rel="noopener">→ код</a>
+      </div>
+    </div>
+
+    <div class="project p-c3">
+      <div class="p-index">04</div>
+      <div>
+        <div class="p-name">Vite &amp; Gourmand</div>
+        <div class="p-role">Кейтеринг — учебный проект (комплексная финальная работа)</div>
+        <p class="p-desc">
+          Полноценное приложение с фронтендом и отдельно развёрнутым API, реляционной и
+          нереляционной базами данных, и выстроенным Git-процессом (main / develop / feature).
+        </p>
+        <div class="p-automation">
+          <b>Что автоматизировано</b>
+          Разделение фронтенда и API на отдельные окружения (Netlify + Railway) — типовая
+          схема для реального продакшена, а не единый монолитный скрипт.
+        </div>
+        <div class="p-stack">
+          <span>Vite</span><span>Express</span><span>MySQL</span>
+          <span>MongoDB</span><span>Railway</span>
+        </div>
+        <div class="p-meta">
+          <div class="p-status">фронтенд + API развёрнуты раздельно</div>
+          <div class="p-deadline">Срок — 2 недели</div>
+        </div>
+      </div>
+      <div class="p-links">
+        <a href="https://vite-gourmand-traiteur.netlify.app/" target="_blank" rel="noopener">→ сайт</a>
+        <a href="https://github.com/catcodecat/vite-gourmand" target="_blank" rel="noopener">→ код</a>
+      </div>
+    </div>
+
+    <div class="project p-c2">
+      <div class="p-index">05</div>
+      <div>
+        <div class="p-name">Quai Antique</div>
+        <div class="p-role">Ресторан — учебный проект (тренировочный экзаменационный кейс)</div>
+        <p class="p-desc">
+          Система бронирования столиков с регистрацией и входом пользователей, автоподстановкой
+          данных для авторизованного гостя и защищённой ролью «admin» панелью управления.
+        </p>
+        <div class="p-automation">
+          <b>Что автоматизировано</b>
+          Бронирования и учётные записи хранятся в базе с проверкой прав доступа — ресторану
+          не нужно вести список бронирований вручную.
+        </div>
+        <div class="p-stack">
+          <span>HTML/CSS/JS</span><span>Node · Express</span><span>PostgreSQL</span>
+          <span>JWT</span><span>Helmet</span><span>Rate limiting</span>
+        </div>
+        <div class="p-meta">
+          <div class="p-status">авторизация + роли</div>
+          <div class="p-deadline">Срок — 11 дней</div>
+        </div>
+      </div>
+      <div class="p-links">
+        <a href="https://quai-antique-projet.netlify.app/" target="_blank" rel="noopener">→ сайт</a>
+        <a href="https://github.com/catcodecat/Quai_Antique_Project" target="_blank" rel="noopener">→ код</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="automation">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Не только сайты</h2>
+      <div class="rule"></div>
+    </div>
+    <p class="pitch" style="margin-bottom:20px;">
+      Сайт — это только видимая часть. Та же логика «форма → база → статус → уведомление»,
+      которую вы видите в проектах выше, решает и внутренние задачи бизнеса, где сейчас
+      что-то делается вручную.
+    </p>
+    <div class="example-box">
+      <div class="example-label">Пример — строительная компания</div>
+      <p class="example-text">
+        Прораб на объекте фотографирует акт выполненных работ и отправляет в общий чат.
+        Бухгалтер вручную ищет нужное сообщение среди сотен других, вносит данные в Excel,
+        потом пересчитывает смету. При задержке — никто не замечает вовремя.
+      </p>
+      <p class="example-text">
+        <b>Как это автоматизируется:</b> прораб загружает акт через форму на телефоне →
+        файл и данные сразу попадают в базу, привязанные к объекту и этапу →
+        бухгалтер видит статус по каждому объекту в одной панели → если этап просрочен,
+        уведомление уходит руководителю автоматически, без напоминаний вручную.
+      </p>
+    </div>
+    <div class="stack-grid automation-grid" style="margin-top:24px;">
+      <div class="stack-item">
+        <div class="k">Обработка заявок и лидов</div>
+        <div class="v">Заявки с сайта, почты или мессенджера автоматически попадают в одну
+          таблицу или CRM — никто не теряется между каналами.</div>
+      </div>
+      <div class="stack-item">
+        <div class="k">Синхронизация данных</div>
+        <div class="v">Сайт, Google Sheets, Notion или CRM обмениваются данными сами —
+          не нужно вносить одно и то же вручную в два места.</div>
+      </div>
+      <div class="stack-item">
+        <div class="k">Уведомления клиентам</div>
+        <div class="v">Автоматические письма или сообщения о статусе заявки, брони или
+          заказа — снижает число «а что с моим запросом?» в поддержке.</div>
+      </div>
+      <div class="stack-item">
+        <div class="k">Регулярные отчёты</div>
+        <div class="v">Данные из разных источников сами собираются в сводку по расписанию —
+          вместо ручного сбора цифр каждую неделю.</div>
+      </div>
+      <div class="stack-item">
+        <div class="k">Первичная обработка обращений</div>
+        <div class="v">Чат-бот или AI-ассистент сортирует и отвечает на типовые вопросы,
+          передавая человеку только то, что действительно требует его участия.</div>
+      </div>
+      <div class="stack-item">
+        <div class="k">Внутренний документооборот</div>
+        <div class="v">Согласования, напоминания и чек-листы идут по заданному сценарию —
+          задачи не теряются между сотрудниками.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Стек и образование</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="stack-grid automation-grid">
+      <div class="stack-item"><div class="k">Фронтенд</div><div class="v">React, Vite, HTML/CSS/JS</div></div>
+      <div class="stack-item"><div class="k">Бэкенд</div><div class="v">Node.js, Express, MVC</div></div>
+      <div class="stack-item"><div class="k">Базы данных</div><div class="v">PostgreSQL, MySQL, MongoDB, SQLite</div></div>
+      <div class="stack-item"><div class="k">Безопасность</div><div class="v">JWT, bcrypt, Helmet, rate limiting</div></div>
+      <div class="stack-item"><div class="k">Деплой</div><div class="v">Netlify, Railway, Docker</div></div>
+      <div class="stack-item"><div class="k">AI-инструменты</div><div class="v">Claude Code, Codex</div></div>
+    </div>
+    <div class="diploma-block">
+      <img class="diploma-img" src="img/diploma.jpg" alt="Диплом Studi — Développeur No-Code" loading="lazy">
+      <div class="note-box">
+        Диплом школы Studi — «Développeur No-Code» (Париж, 2026). Выдан на девичью фамилию — Кругляк.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="approach" class="approach">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Как я работаю с ИИ</h2>
+      <div class="rule"></div>
+    </div>
+    <p>
+      Все пять проектов сделаны с помощью AI-инструментов разработки — <strong>Claude Code</strong>
+      и <strong>Codex</strong>. Для меня это ускорение написания кода, а не замена понимания
+      того, что именно пишется.
+    </p>
+    <p>
+      В каждом проекте архитектурные решения — структура маршрутов, модель данных, логика
+      ролей и авторизации — принимала я сама, отлаживала сгенерированный код и документировала
+      результат (схемы базы данных, флоу авторизации, меры безопасности — в папках
+      <code>docs/</code> каждого репозитория).
+    </p>
+    <p>
+      Именно это — управлять AI-инструментом с техническим пониманием, а не просто нажимать
+      «сгенерировать» — я хочу применять в работе, особенно там, где задача выстроить
+      автоматизацию рабочего процесса: от формы на сайте до готового отчёта или уведомления.
+    </p>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Контакты</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="contact-line">Email — <a href="mailto:larisabelenkaja@gmail.com">larisabelenkaja@gmail.com</a></div>
+    <div class="contact-line">Telegram — <a href="https://t.me/laralaura05" target="_blank" rel="noopener">@laralaura05</a></div>
+    <div class="contact-line">GitHub — <a href="https://github.com/catcodecat" target="_blank" rel="noopener">github.com/catcodecat</a></div>
+    <div class="foot-note">Обновлено — август 2026</div>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+
+</body>
+</html>
