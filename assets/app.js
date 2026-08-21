@@ -47,3 +47,13 @@ if('IntersectionObserver' in window && !reduceMotion){
 } else {
   items.forEach(i=>i.classList.add('in-view'));
 }
+
+// clickable project cards -> open demo in a new tab
+document.querySelectorAll('.project[data-demo]').forEach(card => {
+  card.addEventListener('click', () => {
+    window.open(card.dataset.demo, '_blank', 'noopener');
+  });
+  card.querySelectorAll('.p-demo-btn, .p-repo').forEach(link => {
+    link.addEventListener('click', (e) => e.stopPropagation());
+  });
+});
